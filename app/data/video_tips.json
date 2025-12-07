@@ -1,0 +1,42 @@
+[
+    {
+        "category": "Lighting",
+        "tip": "Ensure your face is well-lit. Natural light from a window facing you is best. Avoid backlighting (windows behind you)."
+    },
+    {
+        "category": "Audio",
+        "tip": "Use a quiet room. If possible, use an external microphone or hold your phone close to avoid echo."
+    },
+    {
+        "category": "Camera Angle",
+        "tip": "Position the camera at eye level. Looking down at the camera creates an unflattering double-chin effect. Looking up makes you look small."
+    },
+    {
+        "category": "Background",
+        "tip": "Keep the background clutter-free. A plain wall or a neatly organized bookshelf works well. Avoid messy beds or kitchens."
+    },
+    {
+        "category": "Clothing (LinkedIn)",
+        "tip": "Wear professional attire. Solid colors work best on camera. Avoid busy patterns or bright white/black which can mess with exposure."
+    },
+    {
+        "category": "Clothing (Hinge/Instagram)",
+        "tip": "Wear something that shows your personality but is still neat. Avoid logos or distracting graphics unless they are relevant to your interests."
+    },
+    {
+        "category": "Eye Contact",
+        "tip": "Look directly at the camera lens, not at yourself on the screen. This simulates eye contact with the viewer."
+    },
+    {
+        "category": "Energy",
+        "tip": "Video eats energy. You need to be about 10-20% more energetic than you would be in a normal conversation."
+    },
+    {
+        "category": "Scripting",
+        "tip": "Keep it short. 30-60 seconds is ideal. Get to the point quickly."
+    },
+    {
+        "category": "Body Language",
+        "tip": "Sit up straight or stand. Good posture conveys confidence."
+    }
+]
